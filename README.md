@@ -128,3 +128,5 @@ docs/figures/    figures, written by scripts/make_figures.py
 ## Credits
 
 The Fast-2 and Fast-3 algorithms follow Parker and Parhi. The hybrid structure follows Parhi (ISCAS 2026). The study starts from the [FIR architecture slides](https://inquitive.github.io/assets/docs/fir-architecture-slides.pdf) by Hsiang-Chun Yang and Chi-Han Chiu, whose transposed matrix form is the P layer here.
+
+Released under the [MIT License](LICENSE).
