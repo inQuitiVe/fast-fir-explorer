@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" font-family="Helvetica, Arial, sans-serif"><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#191919"/></marker></defs><rect width="900" height="360" fill="#ffffff"/><text x="20" y="22" font-size="14" text-anchor="start" fill="#191919" font-weight="bold" style="" dominant-baseline="middle">(a) Direct form: delays on the input (input word length)</text>
+<text x="50" y="70" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">x(n)</text>
+<polyline points="75,70 150,70" fill="none" stroke="#191919" stroke-width="1.3"/>
+<circle cx="150" cy="70" r="2.6" fill="#191919"/>
+<polyline points="150,70 150,110" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="150" cy="120" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="150" y="121" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">×</text>
+<text x="176" y="120" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">h<tspan baseline-shift="sub" font-size="72%">0</tspan></text>
+<polyline points="150,130 150,175 290,175" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="212.0" y="59" width="26" height="22" rx="2" fill="#f4f4f4" stroke="#191919" stroke-width="1.4"/>
+<text x="225.0" y="71" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">D</text>
+<polyline points="150,70 212.0,70" fill="none" stroke="#191919" stroke-width="1.3"/>
+<polyline points="238.0,70 300,70" fill="none" stroke="#191919" stroke-width="1.3"/>
+<circle cx="300" cy="70" r="2.6" fill="#191919"/>
+<polyline points="300,70 300,110" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="300" cy="120" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="300" y="121" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">×</text>
+<text x="326" y="120" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">h<tspan baseline-shift="sub" font-size="72%">1</tspan></text>
+<polyline points="300,130 300,165" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="300" cy="175" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="300" y="176" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">+</text>
+<polyline points="310,175 440,175" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="362.0" y="59" width="26" height="22" rx="2" fill="#f4f4f4" stroke="#191919" stroke-width="1.4"/>
+<text x="375.0" y="71" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">D</text>
+<polyline points="300,70 362.0,70" fill="none" stroke="#191919" stroke-width="1.3"/>
+<polyline points="388.0,70 450,70" fill="none" stroke="#191919" stroke-width="1.3"/>
+<circle cx="450" cy="70" r="2.6" fill="#191919"/>
+<polyline points="450,70 450,110" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="450" cy="120" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="450" y="121" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">×</text>
+<text x="476" y="120" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">h<tspan baseline-shift="sub" font-size="72%">2</tspan></text>
+<polyline points="450,130 450,165" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="450" cy="175" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="450" y="176" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">+</text>
+<polyline points="460,175 590,175" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="512.0" y="59" width="26" height="22" rx="2" fill="#f4f4f4" stroke="#191919" stroke-width="1.4"/>
+<text x="525.0" y="71" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">D</text>
+<polyline points="450,70 512.0,70" fill="none" stroke="#191919" stroke-width="1.3"/>
+<polyline points="538.0,70 600,70" fill="none" stroke="#191919" stroke-width="1.3"/>
+<circle cx="600" cy="70" r="2.6" fill="#191919"/>
+<polyline points="600,70 600,110" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="600" cy="120" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="600" y="121" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">×</text>
+<text x="626" y="120" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">h<tspan baseline-shift="sub" font-size="72%">3</tspan></text>
+<polyline points="600,130 600,165" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="600" cy="175" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="600" y="176" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">+</text>
+<polyline points="610,175 680,175" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="705" y="175" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">y(n)</text>
+<polyline points="150,132 150,175 290,175" fill="none" stroke="#c0392b" stroke-width="3" stroke-dasharray="1,0"/>
+<polyline points="310,175 610,175" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="640" y="199" font-size="12" text-anchor="end" fill="#c0392b" font-weight="normal" style="" dominant-baseline="middle">critical path T<tspan baseline-shift="sub" font-size="72%">m</tspan> + (N−1)T<tspan baseline-shift="sub" font-size="72%">a</tspan></text>
+<text x="20" y="222" font-size="14" text-anchor="start" fill="#191919" font-weight="bold" style="" dominant-baseline="middle">(b) Transposed form: delays on the accumulation chain (product word length)</text>
+<text x="50" y="255" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">x(n)</text>
+<polyline points="75,255 600,255" fill="none" stroke="#191919" stroke-width="1.3"/>
+<circle cx="150" cy="255" r="2.6" fill="#191919"/>
+<polyline points="150,255 150,275" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="150" cy="285" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="150" y="286" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">×</text>
+<text x="176" y="285" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">h<tspan baseline-shift="sub" font-size="72%">3</tspan></text>
+<polyline points="150,295 150,315 212.0,315" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<rect x="212.0" y="304" width="26" height="22" rx="2" fill="#f4f4f4" stroke="#191919" stroke-width="1.4"/>
+<text x="225.0" y="316" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">D</text>
+<polyline points="238.0,315 290,315" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="300" cy="255" r="2.6" fill="#191919"/>
+<polyline points="300,255 300,275" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="300" cy="285" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="300" y="286" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">×</text>
+<text x="326" y="285" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">h<tspan baseline-shift="sub" font-size="72%">2</tspan></text>
+<polyline points="300,295 300,305" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="300" cy="315" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="300" y="316" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">+</text>
+<rect x="362.0" y="304" width="26" height="22" rx="2" fill="#f4f4f4" stroke="#191919" stroke-width="1.4"/>
+<text x="375.0" y="316" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">D</text>
+<polyline points="310,315 362.0,315" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<polyline points="388.0,315 440,315" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="450" cy="255" r="2.6" fill="#191919"/>
+<polyline points="450,255 450,275" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="450" cy="285" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="450" y="286" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">×</text>
+<text x="476" y="285" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">h<tspan baseline-shift="sub" font-size="72%">1</tspan></text>
+<polyline points="450,295 450,305" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="450" cy="315" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="450" y="316" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">+</text>
+<rect x="512.0" y="304" width="26" height="22" rx="2" fill="#f4f4f4" stroke="#191919" stroke-width="1.4"/>
+<text x="525.0" y="316" font-size="12" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">D</text>
+<polyline points="460,315 512.0,315" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<polyline points="538.0,315 590,315" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="600" cy="255" r="2.6" fill="#191919"/>
+<polyline points="600,255 600,275" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="600" cy="285" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="600" y="286" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">×</text>
+<text x="626" y="285" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">h<tspan baseline-shift="sub" font-size="72%">0</tspan></text>
+<polyline points="600,295 600,305" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<circle cx="600" cy="315" r="10" fill="#fff" stroke="#191919" stroke-width="1.4"/>
+<text x="600" y="316" font-size="15" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">+</text>
+<polyline points="610,315 680,315" fill="none" stroke="#191919" stroke-width="1.3" marker-end="url(#arr)"/>
+<text x="705" y="315" font-size="13" text-anchor="middle" fill="#191919" font-weight="normal" style="" dominant-baseline="middle">y(n)</text>
+<text x="640" y="337" font-size="12" text-anchor="end" fill="#c0392b" font-weight="normal" style="" dominant-baseline="middle">critical path T<tspan baseline-shift="sub" font-size="72%">m</tspan> + T<tspan baseline-shift="sub" font-size="72%">a</tspan></text></svg>
