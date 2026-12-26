@@ -1,0 +1,122 @@
+[
+ {
+  "condition": "sparse7",
+  "design": "N24_L48_direct",
+  "e1": 448.1327747146916,
+  "e2": 444.1188,
+  "err": 0.009038065298500264,
+  "ratio_e1": 1.0,
+  "ratio_e2": 1.0,
+  "area_err": 0.0,
+  "tie": true,
+  "pass": true
+ },
+ {
+  "condition": "sparse7",
+  "design": "N24_L48_F2hoF2hoF2hoP3oT2",
+  "e1": 332.9345182452309,
+  "e2": 333.1372,
+  "err": -0.000608403248778977,
+  "ratio_e1": 0.7429372209100241,
+  "ratio_e2": 0.7501083043546006,
+  "area_err": 0.0,
+  "tie": false,
+  "pass": true
+ },
+ {
+  "condition": "sparse7",
+  "design": "N32_L64_F2hoF2hoF2hoF2hoP2oT2",
+  "e1": 546.8657518830418,
+  "e2": 545.5907,
+  "err": 0.0023370117618239927,
+  "ratio_e1": 0.7687854429631941,
+  "ratio_e2": 0.77693066145894,
+  "area_err": 2.220446049250313e-16,
+  "tie": false,
+  "pass": true
+ },
+ {
+  "condition": "sparse7",
+  "design": "N32_L64_P2oP2oP2oP2oT2oT2",
+  "e1": 508.3600734509329,
+  "e2": 506.09590000000003,
+  "err": 0.004473803188156378,
+  "ratio_e1": 0.7146540497499686,
+  "ratio_e2": 0.7206893782255774,
+  "area_err": 0.0,
+  "tie": false,
+  "pass": true
+ },
+ {
+  "condition": "sparse7",
+  "design": "N48_L64_F2hoF2hoF2hoF2hoP2oP2",
+  "e1": 637.682690401003,
+  "e2": 636.1956,
+  "err": 0.002337473571025983,
+  "ratio_e1": 0.6475521769012289,
+  "ratio_e2": 0.6589235877425694,
+  "area_err": -2.220446049250313e-16,
+  "tie": false,
+  "pass": true
+ },
+ {
+  "condition": "dense1",
+  "design": "N24_L48_direct",
+  "e1": 704.1196622443883,
+  "e2": 697.87,
+  "err": 0.008955338736997387,
+  "ratio_e1": 1.0,
+  "ratio_e2": 1.0,
+  "area_err": 0.0,
+  "tie": true,
+  "pass": true
+ },
+ {
+  "condition": "dense1",
+  "design": "N24_L48_F2hoF2hoF2hoP3oT2",
+  "e1": 407.3166680915673,
+  "e2": 406.795,
+  "err": 0.0012823857018087192,
+  "ratio_e1": 0.5784764862171885,
+  "ratio_e2": 0.5829094243913623,
+  "area_err": 0.0,
+  "tie": false,
+  "pass": true
+ },
+ {
+  "condition": "dense1",
+  "design": "N32_L64_F2hoF2hoF2hoF2hoP2oT2",
+  "e1": 657.8696849449682,
+  "e2": 656.7406,
+  "err": 0.001719225132370772,
+  "ratio_e1": null,
+  "ratio_e2": null,
+  "area_err": 2.220446049250313e-16,
+  "tie": null,
+  "pass": true
+ },
+ {
+  "condition": "dense1",
+  "design": "N32_L64_P2oP2oP2oP2oT2oT2",
+  "e1": 764.9961304308904,
+  "e2": 761.7395,
+  "err": 0.004275254770023551,
+  "ratio_e1": null,
+  "ratio_e2": null,
+  "area_err": 0.0,
+  "tie": null,
+  "pass": true
+ },
+ {
+  "condition": "dense1",
+  "design": "N48_L64_F2hoF2hoF2hoF2hoP2oP2",
+  "e1": 964.239925982409,
+  "e2": 962.4374,
+  "err": 0.0018728760773520925,
+  "ratio_e1": null,
+  "ratio_e2": null,
+  "area_err": -2.220446049250313e-16,
+  "tie": null,
+  "pass": true
+ }
+]
