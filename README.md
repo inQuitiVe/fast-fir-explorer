@@ -29,11 +29,11 @@ Energies are dynamic, without wires, glitches or leakage.
 
 ```mermaid
 flowchart LR
-    plan["Structure<br/>F2h³∘P2²"] --> graph["Circuit graph<br/>multipliers, adders, registers"]
-    graph --> e0["E0: toggle counts<br/>under 1 s"]
+    plan["Structure<br/>F2h³∘P2²"] --> circuit["Circuit graph<br/>multipliers, adders, registers"]
+    circuit --> e0["E0: toggle counts<br/>under 1 s"]
     e0 -->|"10% kept"| e1["E1: nets inside<br/>synthesized leaf cells<br/>7–15 s"]
     e1 --> front["Best structure<br/>per filter size"]
-    graph --> v["Verilog"] --> e2["E2: synthesis, gate-level<br/>simulation, OpenSTA<br/>hours"]
+    circuit --> v["Verilog"] --> e2["E2: synthesis, gate-level<br/>simulation, OpenSTA<br/>hours"]
     e2 -.->|"checks"| e1
 ```
 
